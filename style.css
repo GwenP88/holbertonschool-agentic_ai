@@ -156,7 +156,7 @@ main {
     border-color var(--transition);
 }
 
-project-card[href]:hover {
+.project-card[href]:hover {
   transform: translateY(-4px);
   border-color: var(--accent);
 }
