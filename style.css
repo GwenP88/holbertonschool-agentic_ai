@@ -1,0 +1,311 @@
+
+/* Charte graphique */
+:root {
+  --bg: #071419;
+  --surface: #0d222a;
+  --border: #1b3c45;
+  --accent: #2dd4bf;
+  --cyan: #67e8f9;
+  --text: #f0fdfa;
+  --text-secondary: #8da8b0;
+  --text-muted: #829da5;
+  --radius: 16px;
+  --transition: 200ms ease;
+}
+
+/* Réinitialisation des styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Styles généraux */
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 6px;
+  border-radius: 4px;
+}
+
+.container {
+  width: min(1120px, 90%);
+  margin-inline: auto;
+}
+
+.accent {
+  color: var(--accent);
+}
+
+/* En-tête */
+.header {
+  border-bottom: 1px solid var(--border);
+}
+
+.header-content {
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.brand-icon {
+  margin-right: 8px;
+  color: var(--accent);
+  font-family: monospace;
+  font-size: 1.5rem;
+}
+
+.github-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  transition: color var(--transition);
+}
+
+.github-link:hover {
+  color: var(--accent);
+}
+
+/* Contenu principal */
+main {
+  flex: 1;
+  padding-bottom: 100px;
+}
+
+/* Section de présentation */
+.hero {
+  padding: 110px 0 100px;
+  text-align: center;
+}
+
+.eyebrow {
+  margin-bottom: 20px;
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  margin-bottom: 20px;
+  font-size: clamp(2rem, 5vw, 3.75rem);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -2px;
+}
+
+.hero-description {
+  max-width: 580px;
+  margin-inline: auto;
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+}
+
+/* Section des projets */
+.projects h2 {
+  margin-bottom: 28px;
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+
+/* Grille des projets */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+/* Cartes des projets */
+.project-card {
+  display: flex;
+  flex-direction: column;
+  padding: 28px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition:
+    transform var(--transition),
+    border-color var(--transition);
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent);
+}
+
+.project-logo {
+  display: block;
+  object-fit: contain;
+  margin-bottom: 24px;
+}
+
+.project-card h3 {
+  margin-bottom: 10px;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.project-description {
+  flex: 1;
+  margin-bottom: 24px;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+/* Statuts des projets */
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.status::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+}
+
+.status-active {
+  color: var(--accent);
+}
+
+.status-active::before {
+  background-color: var(--accent);
+}
+
+.status-pending {
+  color: var(--text-muted);
+}
+
+.status-pending::before {
+  border: 1px solid var(--text-muted);
+}
+
+/* Pied des cartes */
+.card-footer {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--accent);
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: color var(--transition);
+}
+
+.project-link:hover {
+  color: var(--cyan);
+}
+
+.project-unavailable {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+/* Pied de page */
+.footer {
+  padding: 28px 0;
+  border-top: 1px solid var(--border);
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+/* Adaptation tablette */
+@media (max-width: 900px) {
+  .project-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hero {
+    padding: 80px 0;
+  }
+}
+
+/* Adaptation mobile */
+@media (max-width: 600px) {
+  .header-content {
+    min-height: 64px;
+  }
+
+  .github-link {
+    font-size: 0;
+  }
+
+  .hero {
+    padding: 70px 0 60px;
+  }
+
+  .hero h1 {
+    letter-spacing: -1px;
+  }
+
+  .hero-description {
+    font-size: 1rem;
+  }
+
+  .eyebrow {
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .project-card {
+    padding: 24px;
+  }
+
+  main {
+    padding-bottom: 60px;
+  }
+}
+
+/* Respect des préférences d'accessibilité */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none;
+  }
+
+  .project-card:hover {
+    transform: none;
+  }
+}
