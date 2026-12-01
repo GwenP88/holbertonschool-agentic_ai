@@ -4,12 +4,12 @@ import { FolderCode, Users, Sparkles, User, AtSign, Mail} from 'lucide-react'
 function Contact() {
 
   const [formData, setFormData] = useState({
-    name: "",
-    email:"",
-    message:""
+    name: '',
+    email:'',
+    message:''
   })
   const [isSending, setIsSending] = useState(false)
-  const [feedback, setFeedback] = useState("Please fill all required fields.")
+  const [feedback, setFeedback] = useState('Please fill all required fields.')
 
   const isNameValid = formData.name.trim().length >= 2
   const isEmailValid = formData.email.trim().includes('@') && formData.email.trim().includes('.')
@@ -78,7 +78,7 @@ function Contact() {
             <textarea name='message' id='message' required autoComplete='off' placeholder='Tell us about your project or learning goals!' value={formData.message} onChange={handleChange} className={`form-input text-sm shadow-surface transition min-h-32 resize-none ${isMessageValid ? 'focus:border-primary' : 'focus:border-red-500'}`}></textarea>
           </div>
           <button type='submit' className='w-full btn-primary text-foreground transition disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:bg-primary' disabled={!isFormValid || isSending}>{isSending ? 'Sending...' : 'Send message'}</button>
-          <p className='min-h-5 text-sm text-muted transition' aria-live="polite">{feedback}</p>
+          <p className='min-h-5 text-sm text-muted transition' aria-live='polite'>{feedback}</p>
 
         </form>
 

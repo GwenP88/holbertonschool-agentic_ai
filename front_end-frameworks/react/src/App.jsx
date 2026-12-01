@@ -4,6 +4,7 @@ import About from './sections/About.jsx'
 import Features from './sections/Features.jsx'
 import Insights from './sections/Insights.jsx'
 import Contact from './sections/Contact.jsx'
+import Footer from './components/Footer.jsx'
 
 function App() {
   // Fragment (<> </>) : Regroupe les composants sans ajouter de balise HTML au DOM
@@ -17,7 +18,8 @@ function App() {
         <Features />
         <Insights />
         <Contact />
-      </main>   
+      </main> 
+      <Footer />  
     </>
   )
 }
