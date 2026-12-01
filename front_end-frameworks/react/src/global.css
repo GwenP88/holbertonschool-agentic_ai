@@ -90,6 +90,17 @@
   .grid-overlay {
     @apply bg-[linear-gradient(to_right,rgba(148,163,184,0.12)_1px,transparent_1px),linear-gradient(to_bottom,rgba(148,163,184,0.12)_1px,transparent_1px)] bg-[size:72px_72px] opacity-30;
   }
+  .hero-gradient {
+    background: radial-gradient(circle at 15% 10%, rgba(168, 85, 247, 0.35), transparent 32%),
+                radial-gradient(circle at 85% 60%, rgba(59, 130, 246, 0.25), transparent 28%),
+                linear-gradient(135deg, #1e1238 0%, #0f172a 45%, #020617 100%);
+  }
+  .hero-bottom-fade {
+    background: linear-gradient(to bottom, transparent, black);
+  }
+  .hero-vignette {
+    background: radial-gradient(circle at 50% 40%, transparent 0%, rgba(2, 6, 23, 0.45) 75%);
+  }
 }
 
 @layer base {
