@@ -23,7 +23,7 @@ function Insights() {
   }, [])
 
   return (
-    <section id='insights-section' className='section-spacing relative flex flex-col justify-center items-center border-b border-surface bg-black overflow-hidden'>
+    <section id='insights-section' className='section-spacing relative flex flex-col justify-center items-center border-b border-surface bg-black overflow-hidden scroll-mt-10'>
       <div className='relative container-page w-full flex flex-col justify-center items-center gap-8 text-center'>
         <SectionBadge 
           text='Insights'

@@ -6,7 +6,7 @@ import SectionTitle from '../ui/SectionTitle.jsx'
 
 function Features() {
   return (
-    <section id='features-section' className='section-spacing relative flex flex-col justify-center items-center bg-black overflow-hidden'>
+    <section id='features-section' className='section-spacing relative flex flex-col justify-center items-center bg-black overflow-hidden scroll-mt-10'>
       <div className='relative container-page w-full flex flex-col justify-center items-center gap-8 text-center'>
         <SectionBadge 
           text='Features'

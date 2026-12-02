@@ -35,7 +35,7 @@
     @apply pt-36 pb-24;
   }
   .section-spacing {
-    @apply py-24;
+    @apply py-14;
   }
 
   /* Grilles responsive */
@@ -110,5 +110,8 @@
   }
   :focus-visible {
     @apply outline-2 outline-offset-4 outline-primary;
+  }
+  html {
+    @apply scroll-smooth motion-reduce:scroll-auto;
   }
 }

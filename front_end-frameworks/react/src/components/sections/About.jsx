@@ -4,7 +4,7 @@ import SectionTitle from '../ui/SectionTitle.jsx'
 
 function About() {
   return (
-    <section id='about-section' className='section-spacing relative flex flex-col justify-center items-center bg-black overflow-hidden'>
+    <section id='about-section' className='section-spacing relative flex flex-col justify-center items-center bg-black overflow-hidden pt-24'>
       <div className='relative container-page flex flex-col justify-center items-center gap-8 text-center'>
         <SectionBadge 
           text='What is Agentic AI?'

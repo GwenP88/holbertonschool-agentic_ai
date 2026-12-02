@@ -7,7 +7,7 @@ import ContactForm from '../forms/ContactForm.jsx'
 function Contact() {
 
   return (
-    <section id='contact-section' className='section-spacing relative flex flex-col justify-center items-center border-b border-surface overflow-hidden'>
+    <section id='contact-section' className='section-spacing relative flex flex-col justify-center items-center border-b border-surface overflow-hidden pt-24'>
       <div className='absolute inset-0 hero-gradient'></div>
       <div className='absolute inset-0 grid-overlay'></div>
       <div className='absolute inset-x-0 bottom-0 h-48 hero-bottom-fade'></div>
