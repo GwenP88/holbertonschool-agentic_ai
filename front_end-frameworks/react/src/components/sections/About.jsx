@@ -1,11 +1,20 @@
-import steps from '../data/steps.js'
+import steps from '../../data/steps.js'
+import SectionBadge from '../ui/SectionBadge.jsx'
+import SectionTitle from '../ui/SectionTitle.jsx'
 
 function About() {
   return (
     <section id='about-section' className='section-spacing relative flex flex-col justify-center items-center bg-black overflow-hidden'>
       <div className='relative container-page flex flex-col justify-center items-center gap-8 text-center'>
-        <p className='eyebrow flex items-center justify-center gap-2'><span className='block text-[8px]'>✦</span>What is Agentic AI?<span className='block text-[8px]'>✦</span></p>
-        <h2 className='max-w-4xl section-title'>AI that does more than answer<span className='block text-accent'>It acts with purpose</span></h2>
+        <SectionBadge 
+          text='What is Agentic AI?'
+        />
+        <SectionTitle 
+          as='h2'
+          title='AI that does more than answer'
+          subtitle='It acts with purpose'
+          className='max-w-4xl section-title'
+        />  
         <p className='max-w-2xl body-text text-start'>Agentic AI refers to artificial intelligence systems designed to pursue goals, make decisions, use tools, and adapt their actions across multiple steps. Instead of only responding to a single prompt, an AI agent can break down a task, plan a strategy, execute actions, evaluate results, and continue until the objective is reached.</p>
         <div className='mt-8 grid md:grid-cols-[1fr_1.2fr] justify-center items-center gap-8'>
           <div className='card-feature flex flex-col justify-center items-start gap-4 text-start'>

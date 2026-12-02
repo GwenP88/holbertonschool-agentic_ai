@@ -1,12 +1,22 @@
-import features from '../data/features.js'
-import FeatureCard from '../components/FeatureCard.jsx'
+import features from '../../data/features.js'
+import FeatureCard from '../cards/FeatureCard.jsx'
+import SectionBadge from '../ui/SectionBadge.jsx'
+import SectionTitle from '../ui/SectionTitle.jsx'
+
 
 function Features() {
   return (
     <section id='features-section' className='section-spacing relative flex flex-col justify-center items-center bg-black overflow-hidden'>
       <div className='relative container-page w-full flex flex-col justify-center items-center gap-8 text-center'>
-        <p className='eyebrow flex items-center justify-center gap-2'><span className='block text-[8px]'>✦</span>Features<span className='block text-[8px]'>✦</span></p>
-        <h2 className='max-w-4xl section-title'>Everything you need to build<span className='block text-accent'>With powerful AI agents</span></h2>
+        <SectionBadge 
+          text='Features'
+        />
+        <SectionTitle 
+          as='h2'
+          title='Everything you need to build'
+          subtitle='With powerful AI agents'
+          className='max-w-4xl section-title'
+        />  
         <div className='w-full mx-auto mt-12 grid-features'>
           {features.map((feature) => (
             <FeatureCard 

@@ -1,6 +1,9 @@
 import { useState, useEffect } from 'react'
-import { getInsights } from '../services/insightsService.js'
-import InsightCard from '../components/InsightCard.jsx'
+import { getInsights } from '../../services/insightsService.js'
+import InsightCard from '../cards/InsightCard.jsx'
+import SectionBadge from '../ui/SectionBadge.jsx'
+import SectionTitle from '../ui/SectionTitle.jsx'
+
 
 function Insights() {
 
@@ -22,8 +25,15 @@ function Insights() {
   return (
     <section id='insights-section' className='section-spacing relative flex flex-col justify-center items-center border-b border-surface bg-black overflow-hidden'>
       <div className='relative container-page w-full flex flex-col justify-center items-center gap-8 text-center'>
-        <p className='eyebrow flex items-center justify-center gap-2'><span className='block text-[8px]'>✦</span>Insights<span className='block text-[8px]'>✦</span></p>
-        <h2 className='max-w-4xl section-title'>Explore Agentic AI<span className='block text-accent'>Through real-world scenes</span></h2>
+        <SectionBadge 
+          text='Insights'
+        />
+        <SectionTitle 
+          as='h2'
+          title='Explore Agentic AI'
+          subtitle='Through real-world scenes'
+          className='max-w-4xl section-title'
+        />  
         {error && <p className='text-sm text-red-500' role='alert'>{error}</p>} 
         <div className='w-full mt-12 grid-gallery'>
           {insights.map((insight, index) => (

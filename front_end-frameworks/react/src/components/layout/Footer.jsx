@@ -1,4 +1,5 @@
-import { BrainCircuit } from 'lucide-react'
+import Brand from '../ui/Brand.jsx'
+import SocialLink from '../ui/SocialLink.jsx'
 
 function Footer() {
 
@@ -8,18 +9,29 @@ function Footer() {
     <footer className='bg-black px-6'>
       <div className='max-w-6xl mx-auto pt-24 pb-12 grid md:grid-cols-5 gap-8'>
         <div className='md:col-span-2 flex flex-col justify-start items-start gap-4'>
-          <a href='#top' className='flex justify-center items-center gap-2'>
-            <div className='w-7 h-7 icon-container'>
-              <BrainCircuit className='w-4 h-4' aria-hidden='true' />
-            </div>
-            <span className='text-sm font-bold'>Agentic AI</span>
-          </a>
+          <Brand />
           <p className='text-xs text-muted'>Explore the future of development with Agentic AI.</p>
           <div className='flex justify-start items-center gap-2'>
-            <a href='https://www.instagram.com/holbertonfrance/' className='w-8 h-8 flex justify-center items-center rounded-md border border-border bg-background hover:bg-primary shadow-surface hover:shadow-primary/40 transition' target='_blank' rel='noopener noreferrer' aria-label='Instagram'><i className='bi bi-instagram'></i></a>
-            <a href='https://www.tiktok.com/@holbertonfrance' className='w-8 h-8 flex justify-center items-center rounded-md border border-border bg-background hover:bg-primary shadow-surface hover:shadow-primary/40 transition' target='_blank' rel='noopener noreferrer' aria-label='TikTok'><i className='bi bi-tiktok'></i></a>
-            <a href='https://x.com/HolbertonFRA' className='w-8 h-8 flex justify-center items-center rounded-md border border-border bg-background hover:bg-primary shadow-surface hover:shadow-primary/40 transition' target='_blank' rel='noopener noreferrer' aria-label='X'><i className='bi bi-twitter-x'></i></a>
-            <a href='https://www.youtube.com/@HolbertonFrance' className='w-8 h-8 flex justify-center items-center rounded-md border border-border bg-background hover:bg-primary shadow-surface hover:shadow-primary/40 transition' target='_blank' rel='noopener noreferrer' aria-label='YouTube'><i className='bi bi-youtube'></i></a>
+            <SocialLink
+              href='https://www.instagram.com/holbertonfrance/'
+              label='Instagram'
+              icon='bi bi-instagram'
+            />
+            <SocialLink
+              href='https://www.tiktok.com/@holbertonfrance'
+              label='TikTok'
+              icon='bi bi-tiktok'
+            />
+            <SocialLink
+              href='https://x.com/HolbertonFRA'
+              label='X'
+              icon='bi bi-twitter-x'
+            />
+            <SocialLink
+              href='https://www.youtube.com/@HolbertonFrance'
+              label='YouTube'
+              icon='bi bi-youtube'
+            />
           </div>
         </div>
         <div>
