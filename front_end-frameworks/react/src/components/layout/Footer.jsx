@@ -1,5 +1,7 @@
 import Brand from '../ui/Brand.jsx'
 import SocialLink from '../ui/SocialLink.jsx'
+import FooterNav from './FooterNav.jsx'
+import fNavigations from '../../data/footerNav.js'
 
 function Footer() {
 
@@ -34,32 +36,13 @@ function Footer() {
             />
           </div>
         </div>
-        <div>
-          <h3 className='mb-4 text-sm font-bold'>Navigation</h3>
-          <ul className='text-xs text-muted flex flex-col justify-start items-start gap-2'>
-            <li><a href='#hero-section' className='hover:text-foreground'>Hero section</a></li>
-            <li><a href='#about-section' className='hover:text-foreground'>About</a></li>
-            <li><a href='#features-section' className='hover:text-foreground'>Features</a></li>
-            <li><a href='#insights-section' className='hover:text-foreground'>Insights</a></li>
-            <li><a href='#contact-section' className='hover:text-foreground'>Contact</a></li>           
-          </ul>
-        </div>
-        <div>
-          <h3 className='mb-4 text-sm font-bold'>Holberton School</h3>
-          <ul className='text-xs text-muted flex flex-col justify-start items-start gap-2'>
-            <li><a href='https://www.holbertonschool.fr/' className='hover:text-foreground' target='_blank' rel='noopener noreferrer'>About</a></li>
-            <li><a href='https://www.holbertonschool.fr/methodologie' className='hover:text-foreground' target='_blank' rel='noopener noreferrer'>Methodology</a></li>
-            <li><a href='https://www.holbertonschool.fr/a-propos' className='hover:text-foreground' target='_blank' rel='noopener noreferrer'>Story</a></li>
-            <li><a href='https://www.holbertonschool.fr/' className='hover:text-foreground' target='_blank' rel='noopener noreferrer'>Agenda</a></li>           
-          </ul>
-        </div>
-        <div>
-          <h3 className='mb-4 text-sm font-bold'>Curriculum</h3>
-          <ul className='text-xs text-muted flex flex-col justify-start items-start gap-2'>
-            <li><a href='https://www.holbertonschool.fr/programme/bachelor-ai-augmented-software-engineering' className='hover:text-foreground' target='_blank' rel='noopener noreferrer'>Bachelor</a></li>
-            <li><a href='https://www.holbertonschool.fr/programme/bachelor-ai-augmented-software-engineering#programme' className='hover:text-foreground' target='_blank' rel='noopener noreferrer'>Program</a></li>         
-          </ul>
-        </div>
+        {fNavigations.map((navigation) => (
+            <FooterNav
+              key={navigation.title}
+              title={navigation.title}
+              links={navigation.links}
+            />
+          ))} 
       </div>
       <div className='max-w-6xl mx-auto pt-6 pb-24 flex flex-col md:flex-row justify-center md:justify-between items-start md:items-center text-xs text-muted border-t border-surface'>
         <p>© {currentYear} ✦ <a href='https://github.com/GwenP88' className='hover:text-foreground' target='_blank' rel='noopener noreferrer'>Gwen Pichot</a></p>

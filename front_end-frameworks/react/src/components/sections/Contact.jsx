@@ -1,52 +1,10 @@
-import { useState } from 'react'
-import { FolderCode, Users, Sparkles, User, AtSign, Mail} from 'lucide-react'
+import { FolderCode, Users, Sparkles } from 'lucide-react'
 import SectionBadge from '../ui/SectionBadge.jsx'
 import SectionTitle from '../ui/SectionTitle.jsx'
 import Button from '../ui/Button.jsx'
+import ContactForm from '../forms/ContactForm.jsx'
 
 function Contact() {
-
-  const [formData, setFormData] = useState({
-    name: '',
-    email:'',
-    message:''
-  })
-  const [isSending, setIsSending] = useState(false)
-  const [feedback, setFeedback] = useState('Please fill all required fields.')
-
-  const isNameValid = formData.name.trim().length >= 2
-  const isEmailValid = formData.email.trim().includes('@') && formData.email.trim().includes('.')
-  const isMessageValid = formData.message.trim().length >= 10
-  const isFormValid = isNameValid && isEmailValid && isMessageValid
-
-  function handleChange(event) {
-    const { name, value } = event.target
-
-    setFormData(previous => ({
-      ...previous,
-      [name]: value
-    }))
-  }
-
-  async function handleSubmit(event) {
-    event.preventDefault()
-
-    if (!isFormValid || isSending)
-      return
-
-    setIsSending(true)
-    setFeedback('Sending message...')
-
-    await new Promise(resolve => setTimeout(resolve, 1500))
-
-    setIsSending(false)
-    setFormData({ name: '', email: '', message: '' })
-    setFeedback('Message sent successfully!')
-
-    await new Promise(resolve => setTimeout(resolve, 3000))
-
-    setFeedback('Please fill all required fields.')
-  }
 
   return (
     <section id='contact-section' className='section-spacing relative flex flex-col justify-center items-center border-b border-surface overflow-hidden'>
@@ -81,28 +39,7 @@ function Contact() {
           <span className='flex justify-center items-center gap-2'><Sparkles className='w-4 h-4 text-primary'/>AI-powered workflows</span>
         </div>
 
-        <form className='w-full max-w-2xl mt-8 p-8 flex flex-col justify-center items-center gap-8 text-start rounded-3xl border border-border bg-background/80 backdrop-blur shadow-2xl shadow-background/40' onSubmit={handleSubmit}>
-          <div className='w-full flex flex-col gap-2'>
-            <label htmlFor='name' className='ms-2 flex justify-start items-center gap-2 text-sm font-semibold'><User className='w-4 h-4 text-primary'/>Full name</label>
-            <input type='text' id='name' name='name' required autoComplete='off' placeholder='Your full name...' value={formData.name} onChange={handleChange} className={`form-input text-sm shadow-surface transition ${isNameValid ? 'focus:border-primary' : 'focus:border-red-500'}`} />
-          </div>
-          <div className='w-full flex flex-col gap-2'>
-            <label htmlFor='email' className='ms-2 flex justify-start items-center gap-2 text-sm font-semibold'><AtSign className='w-4 h-4 text-primary'/>Email</label>
-            <input type='email' id='email' name='email' required autoComplete='off' placeholder='you@example.com' value={formData.email} onChange={handleChange} className={`form-input text-sm shadow-surface transition ${isEmailValid ? 'focus:border-primary' : 'focus:border-red-500'}`} />
-          </div>
-          <div className='w-full flex flex-col gap-2'>
-            <label htmlFor='message' className='ms-2 flex justify-start items-center gap-2 text-sm font-semibold'><Mail className='w-4 h-4 text-primary'/>Message</label>
-            <textarea name='message' id='message' required autoComplete='off' placeholder='Tell us about your project or learning goals!' value={formData.message} onChange={handleChange} className={`form-input text-sm shadow-surface transition min-h-32 resize-none ${isMessageValid ? 'focus:border-primary' : 'focus:border-red-500'}`}></textarea>
-          </div>
-          <Button
-            type='submit'
-            className='w-full disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:bg-primary'
-            disabled={!isFormValid || isSending}
-            text={isSending ? 'Sending...' : 'Send message'}
-          />
-          <p className='min-h-5 text-sm text-muted transition' aria-live='polite'>{feedback}</p>
-
-        </form>
+        <ContactForm />
 
       </div>
     </section>
