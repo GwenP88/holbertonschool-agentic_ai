@@ -2,6 +2,10 @@ import Brand from '../ui/Brand.jsx'
 import SocialLink from '../ui/SocialLink.jsx'
 import FooterNav from './FooterNav.jsx'
 import fNavigations from '../../data/footerNav.js'
+import Instagram from '../../assets/icons/instagram.svg'
+import TikTok from '../../assets/icons/tiktok.svg'
+import TwitterX from '../../assets/icons/twitter-x.svg'
+import YouTube from '../../assets/icons/youtube.svg'
 
 function Footer() {
 
@@ -17,22 +21,22 @@ function Footer() {
             <SocialLink
               href='https://www.instagram.com/holbertonfrance/'
               label='Instagram'
-              icon='bi bi-instagram'
+              icon={Instagram}
             />
             <SocialLink
               href='https://www.tiktok.com/@holbertonfrance'
               label='TikTok'
-              icon='bi bi-tiktok'
+              icon={TikTok}
             />
             <SocialLink
               href='https://x.com/HolbertonFRA'
               label='X'
-              icon='bi bi-twitter-x'
+              icon={TwitterX}
             />
             <SocialLink
               href='https://www.youtube.com/@HolbertonFrance'
               label='YouTube'
-              icon='bi bi-youtube'
+              icon={YouTube}
             />
           </div>
         </div>

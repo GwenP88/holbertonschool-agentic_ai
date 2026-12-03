@@ -10,9 +10,6 @@ import './global.css'
 // Importe le composant principal de l'application
 import App from './App.jsx'
 
-// Importe la bibliothèque d'icônes Bootstrap
-import 'bootstrap-icons/font/bootstrap-icons.css'
-
 // Initialise React dans l'élément HTML root et affiche l'application
 createRoot(document.getElementById('root')).render(
   // Active les vérifications supplémentaires en développement
