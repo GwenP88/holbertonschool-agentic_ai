@@ -1,7 +1,8 @@
-import insights from '../data/insights.js'
-
 async function getInsights() {
-  return insights;
+  const response = await fetch('./data/insights.json')
+  if (!response.ok)
+    throw new Error ('Unable to load insights')
+  return await response.json()
 }
 
 export {getInsights}

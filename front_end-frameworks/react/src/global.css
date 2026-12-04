@@ -59,7 +59,7 @@
 
   /* Cartes */
   .card-stat {
-    @apply p-6 rounded-xl border border-border bg-background shadow-xl shadow-background/40;
+    @apply py-6 px-2 min-[375px]:px-6 rounded-xl border border-border bg-background shadow-xl shadow-background/40;
   }
   .card-feature {
     @apply p-8 rounded-3xl border border-border bg-background shadow-xl shadow-background/40;

@@ -14,6 +14,7 @@ function About() {
           title='AI that does more than answer'
           subtitle='It acts with purpose'
           className='max-w-4xl section-title'
+          animation='fade-up'
         />  
         <p className='max-w-2xl body-text text-start'>Agentic AI refers to artificial intelligence systems designed to pursue goals, make decisions, use tools, and adapt their actions across multiple steps. Instead of only responding to a single prompt, an AI agent can break down a task, plan a strategy, execute actions, evaluate results, and continue until the objective is reached.</p>
         <div className='mt-8 grid md:grid-cols-[1fr_1.2fr] justify-center items-center gap-8'>

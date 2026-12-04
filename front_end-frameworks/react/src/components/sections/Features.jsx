@@ -16,14 +16,16 @@ function Features() {
           title='Everything you need to build'
           subtitle='With powerful AI agents'
           className='max-w-4xl section-title'
+          animation='fade-up'
         />  
         <div className='w-full mx-auto mt-12 grid-features'>
-          {features.map((feature) => (
+          {features.map((feature, index) => (
             <FeatureCard 
               key={feature.title}
               icon={feature.icon}
               title={feature.title}
               description={feature.description}
+              delay={index * 100}
             />
           ))}
         </div>
