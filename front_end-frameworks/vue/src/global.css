@@ -1,0 +1,117 @@
+@import 'tailwindcss';
+
+@theme inline {
+  /* Palette de couleurs */
+    --color-background: var(--color-slate-950);
+    --color-surface: var(--color-slate-900);
+    --color-border: var(--color-slate-800);
+    --color-primary: var(--color-violet-500);
+    --color-primary-hover: var(--color-violet-600);
+    --color-accent: var(--color-violet-300);
+    --color-foreground: var(--color-slate-50);
+    --color-secondary: var(--color-slate-300);
+    --color-muted: var(--color-slate-500);
+    --color-input-background: var(--color-black);
+    --color-on-primary: var(--color-violet-50);
+}
+
+@layer components {
+  /* Style typographique */
+  .hero-title {
+    @apply text-5xl md:text-7xl font-black tracking-tight leading-none;
+  }
+  .section-title {
+    @apply text-4xl md:text-5xl font-black tracking-tight leading-none;
+  }
+  .body-text {
+    @apply text-sm md:text-base text-secondary;
+  }
+
+  /* Conteneurs et espacements */
+  .container-page {
+    @apply max-w-6xl mx-auto px-6;
+  }
+  .section-hero {
+    @apply pt-36 pb-24;
+  }
+  .section-spacing {
+    @apply py-14;
+  }
+
+  /* Grilles responsive */
+  .grid-statistics {
+    @apply grid grid-cols-2 md:grid-cols-4 gap-8;
+  }
+  .grid-features {
+    @apply grid md:grid-cols-3 gap-8;
+  }
+  .grid-gallery {
+    @apply grid sm:grid-cols-2 lg:grid-cols-3 gap-8;
+  }
+
+  /* Boutons */
+  .btn-primary {
+    @apply px-4 py-2 font-semibold rounded-md bg-primary hover:bg-primary-hover shadow-lg shadow-primary/40;
+  }
+  .btn-secondary {
+    @apply px-4 py-2 font-semibold rounded-md border border-border bg-background hover:bg-surface;
+  }
+
+  /* Cartes */
+  .card-stat {
+    @apply py-6 px-2 min-[375px]:px-6 rounded-xl border border-border bg-background shadow-xl shadow-background/40;
+  }
+  .card-feature {
+    @apply p-8 rounded-3xl border border-border bg-background shadow-xl shadow-background/40;
+  }
+
+  /* Ombres et effets lumineux */
+  .icon-container {
+    @apply flex items-center justify-center rounded-lg bg-primary text-white shadow-lg shadow-primary/40;
+  }
+  .glow-primary {
+    @apply shadow-lg shadow-primary/40;
+  }
+  .shadow-surface {
+    @apply shadow-xl shadow-background/40;
+  }
+
+  /* Formulaires */
+  .form-input {
+    @apply px-4 py-2 text-foreground rounded-md border border-border bg-input-background placeholder:text-muted focus:outline-none;
+  } 
+  
+  /* Badges */
+  .eyebrow {
+    @apply px-4 py-2 text-xs text-accent rounded-full border border-primary/20 bg-primary/10;
+  }
+
+  /* Effets d'arrière-plan */
+  .grid-overlay {
+    @apply bg-[linear-gradient(to_right,rgba(148,163,184,0.12)_1px,transparent_1px),linear-gradient(to_bottom,rgba(148,163,184,0.12)_1px,transparent_1px)] bg-[size:72px_72px] opacity-30;
+  }
+  .hero-gradient {
+    background: radial-gradient(circle at 15% 10%, rgba(168, 85, 247, 0.35), transparent 32%),
+                radial-gradient(circle at 85% 60%, rgba(59, 130, 246, 0.25), transparent 28%),
+                linear-gradient(135deg, #1e1238 0%, #0f172a 45%, #020617 100%);
+  }
+  .hero-bottom-fade {
+    background: linear-gradient(to bottom, transparent, black);
+  }
+  .hero-vignette {
+    background: radial-gradient(circle at 50% 40%, transparent 0%, rgba(2, 6, 23, 0.45) 75%);
+  }
+}
+
+@layer base {
+  /* Styles globaux */
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-4 outline-primary;
+  }
+  html {
+    @apply scroll-smooth motion-reduce:scroll-auto;
+  }
+}
