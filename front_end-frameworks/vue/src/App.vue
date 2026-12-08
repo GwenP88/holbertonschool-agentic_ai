@@ -1,14 +1,32 @@
 <script setup>
-import { Brain } from 'lucide-vue-next'
+import { onMounted } from 'vue'
+import AOS from 'aos'
+import 'aos/dist/aos.css'
+import Header from './components/layout/AppHeader.vue'
+import Hero from './components/sections/HeroSection.vue'
+import About from './components/sections/AboutSection.vue'
+import Features from './components/sections/FeaturesSection.vue'
+import Insights from './components/sections/InsightsSection.vue'
+import Contact from './components/sections/ContactSection.vue'
+import Footer from './components/layout/AppFooter.vue'
+
+onMounted(() => {
+  AOS.init({
+    duration: 800,
+    once: true,
+    offset: 80,
+  });
+})
 </script>
 
 <template>
-  <h1 class="hero-title text-primary flex items-center gap-12">
-    <Brain class="size-12" />
-    Agentic AI - Vue.js
-  </h1>
-  <h2 class="body-text">
-    <i class="bi bi-github" />
-    React to Vue.js migration
-  </h2>
+  <Header />
+  <main>
+    <Hero />
+    <About />
+    <Features />
+    <Insights />
+    <Contact />
+  </main>
+  <Footer />  
 </template>
