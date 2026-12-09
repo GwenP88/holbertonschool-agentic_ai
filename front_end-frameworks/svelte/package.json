@@ -25,6 +25,7 @@
   "dependencies": {
     "@lucide/svelte": "^1.89.0",
     "@tailwindcss/vite": "^4.3.5",
+    "aos": "^2.3.4",
     "bootstrap-icons": "^1.13.2",
     "tailwindcss": "^4.3.5"
   }
