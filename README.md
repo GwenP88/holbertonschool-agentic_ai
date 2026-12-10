@@ -351,7 +351,7 @@ sont documentés dans les README correspondants.
 | --- | --- | --- | --- |
 | React | Terminé | Terminé | Projet de référence |
 | Vue.js | Terminé | Terminé | Terminée |
-| Svelte | Terminé | Terminé | En cours |
+| Svelte | Terminé | Terminé | Terminée |
 
 ## Formation
 

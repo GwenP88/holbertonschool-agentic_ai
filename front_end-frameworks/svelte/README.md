@@ -422,8 +422,8 @@ https://gwenp88.github.io/holbertonschool-agentic_ai/front_end-frameworks/svelte
 
 - [x] Task 0 - Project setup
 - [x] Task 1 - React to Svelte migration
-- [ ] Task 2 - Framework analysis
-- [ ] Task 3 - Final assessment
+- [x] Task 2 - Framework analysis
+- [x] Task 3 - Final assessment
 
 ## Ressources
 
